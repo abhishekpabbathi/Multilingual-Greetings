@@ -1,0 +1,44 @@
+.home-bg-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+  gap: 30px;
+}
+.buttons-div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 40px;
+}
+.button {
+  color: #db1c48;
+  background-color: transparent;
+  border-radius: 15px;
+  height: 40px;
+  width: 150px;
+  font-weight: bold;
+  font-size: medium;
+  cursor: pointer;
+  border: solid #db1c48;
+}
+.active-button {
+  color: white;
+  background-color: #db1c48;
+  border-radius: 15px;
+  height: 40px;
+  width: 150px;
+  font-weight: bold;
+  font-size: medium;
+  border: none;
+  cursor: pointer;
+}
+.image {
+  height: 300px;
+  width: 300px;
+}
+.list{
+  list-style-type: none;
+}
